@@ -157,8 +157,8 @@ Last move: <b>e4</b> by <a href="https://github.com/Godse-07">@Godse-07</a> 🟦
 <h2 align="center">💡 Random StackOverflow Wisdom</h2>
 
 <!--START_SECTION:stackoverflow-->
-<p align="center"><i>"WARNING: You need to store uncommitted edits to your stash before doing this, using git stash. Once complete, you can retrieve the stashed uncommitted edits with git stash pop. git reset hard command..."</i></p>
-<p align="center">👍 8658 upvotes</p>
+<p align="center"><i>"To remove a property from an object (mutating the object), you can do it by using the delete keyword, like this: delete myObject.regex; // or, delete myObject['regex']; // or, var prop = &quot;regex&q..."</i></p>
+<p align="center">👍 10001 upvotes</p>
 <!--END_SECTION:stackoverflow-->
 
 <br>
