@@ -157,8 +157,8 @@ Last move: <b>e4</b> by <a href="https://github.com/Godse-07">@Godse-07</a> 🟦
 <h2 align="center">💡 Random StackOverflow Wisdom</h2>
 
 <!--START_SECTION:stackoverflow-->
-<p align="center"><i>"Scoping rules The main difference is scoping rules. Variables declared by var keyword are scoped to the immediate function body (hence the function scope) while let variables are scoped to the immedia..."</i></p>
-<p align="center">👍 8403 upvotes</p>
+<p align="center"><i>"First, view the existing remotes to verify which URL is currently set: git remote -v Then, you can set it with: git remote set-url origin &lt;NEW_GIT_URL_HERE&gt; See git help remote. You also can e..."</i></p>
+<p align="center">👍 11287 upvotes</p>
 <!--END_SECTION:stackoverflow-->
 
 <br>
