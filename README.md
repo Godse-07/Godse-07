@@ -157,8 +157,8 @@ Last move: <b>e4</b> by <a href="https://github.com/Godse-07">@Godse-07</a> 🟦
 <h2 align="center">💡 Random StackOverflow Wisdom</h2>
 
 <!--START_SECTION:stackoverflow-->
-<p align="center"><i>"In Git 1.7.0 and later, you can checkout a new branch: git checkout -b &lt;branch&gt; Edit files, add and commit. Then push with the -u (short for --set-upstream) option: git push -u origin &lt;branc..."</i></p>
-<p align="center">👍 8685 upvotes</p>
+<p align="center"><i>"To rename the current branch: git branch -m &lt;newname&gt; To rename a branch while pointed to any branch: git branch -m &lt;oldname&gt; &lt;newname&gt; -m is short for --move. To push the local..."</i></p>
+<p align="center">👍 19831 upvotes</p>
 <!--END_SECTION:stackoverflow-->
 
 <br>
