@@ -157,8 +157,8 @@ Last move: <b>e4</b> by <a href="https://github.com/Godse-07">@Godse-07</a> 🟦
 <h2 align="center">💡 Random StackOverflow Wisdom</h2>
 
 <!--START_SECTION:stackoverflow-->
-<p align="center"><i>"This depends a lot on what you mean by &quot;revert&quot;. Temporarily switch to a different commit If you want to temporarily go back to it, fool around, then come back to where you are, all you have..."</i></p>
-<p align="center">👍 12607 upvotes</p>
+<p align="center"><i>"⚠ Warning: Any uncommitted local change to tracked files will be lost, even if staged. But any local file that's not tracked by Git will not be affected. First, update all origin/&lt;branch&gt; ref..."</i></p>
+<p align="center">👍 13664 upvotes</p>
 <!--END_SECTION:stackoverflow-->
 
 <br>
