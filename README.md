@@ -157,8 +157,8 @@ Last move: <b>e4</b> by <a href="https://github.com/Godse-07">@Godse-07</a> 🟦
 <h2 align="center">💡 Random StackOverflow Wisdom</h2>
 
 <!--START_SECTION:stackoverflow-->
-<p align="center"><i>"For all unstaged files in current working directory use: git restore . For a specific file use: git restore path/to/file/to/revert That together with git switch replaces the overloaded git checkout..."</i></p>
-<p align="center">👍 7535 upvotes</p>
+<p align="center"><i>"To unstage a specific file git reset &lt;file&gt; That will remove the file from the current index (the &quot;about to be committed&quot; list) without changing anything else. To unstage all files fr..."</i></p>
+<p align="center">👍 13920 upvotes</p>
 <!--END_SECTION:stackoverflow-->
 
 <br>
